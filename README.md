@@ -70,19 +70,6 @@ cd Kotlin-Foundation
    ```
 5. Select the folder where you want to save it
 
-## Build the Project
-```bash
-./gradlew build
-```
-
-## Integrating the SDK
-To integrate this SDK into your mobile application:
-
-```kotlin
-// Initialize the SDK in your Application class or MainActivity
-SDK.init(context)
-```
-
 ## Project Structure
 ```
 BASFsdk/
@@ -99,4 +86,3 @@ The SDK includes built-in support for:
 - Network connectivity checks
 
 ---
-*Last Updated: November 2024*
