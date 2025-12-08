@@ -1,0 +1,3 @@
+artifactoryUrl=https://artifactory.basf.net/artifactory/apache-public/
+artifactoryUser=your-entra-id-username
+artifactoryPassword=your-entra-id-password
